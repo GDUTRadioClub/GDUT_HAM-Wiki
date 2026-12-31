@@ -2,7 +2,7 @@
 title: 社团成员
 description: 
 published: true
-date: 2026-10-22T14:43:42.616Z
+date: 2026-12-31T10:43:52.485Z
 tags: 
 editor: markdown
 dateCreated: 2026-07-18T11:19:27.408Z
@@ -10,12 +10,9 @@ dateCreated: 2026-07-18T11:19:27.408Z
 
 # 社团管理成员
 
-## 现任社团第一负责人 PengYu
-<img src="https://avatars.githubusercontent.com/u/176003914?v=4" width="150" height="150" align="center" />
+## 现任社团负责人 SaltyFish
 
-## 现任社团第二负责人
-
-## 本站腐竹 BI7KHI
+## 本站腐竹 BI7KHI && 技术负责人 && 广工HAM小分队群煮
 
 <img src="https://blog.bi7khi.xyz/images/avatar.png" width="150" height="150" align="center" />
 
