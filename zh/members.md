@@ -2,7 +2,7 @@
 title: 社团成员
 description: 
 published: true
-date: 2026-09-10T04:35:05.921Z
+date: 2026-12-31T10:50:38.870Z
 tags: 
 editor: markdown
 dateCreated: 2026-07-18T11:19:27.408Z
@@ -10,12 +10,9 @@ dateCreated: 2026-07-18T11:19:27.408Z
 
 # 社团管理成员
 
-## 现任社团第一负责人 PengYu
-<img src="https://avatars.githubusercontent.com/u/176003914?v=4" width="150" height="150" align="center" />
+## 现任社团负责人 SaltyFish
 
-## 现任社团第二负责人
-
-## 本站腐竹 BI7KHI
+## 本站腐竹 BI7KHI && 技术负责人 && 广工HAM小分队群煮
 
 <img src="https://blog.bi7khi.xyz/images/avatar.png" width="150" height="150" align="center" />
 
@@ -41,10 +38,11 @@ dateCreated: 2026-07-18T11:19:27.408Z
 |<img src="https://avatars.githubusercontent.com/u/126630350?v=4" width="50" height="50" align="center" />| |BG7MGS| |大学城| |
 | | |BA7NIU| |大学城| |
 |<img src="https://resize.cdn.otakumode.com/full/shop/product/b07ab40793604fc281da289da2eb86a8.jpg" width="50" height="50" align="center" />|Fumo |BH2XWV| |大学城|材料与能源学院 |
-| | |BG5JJY| |大学城| |
+|<img src="https://avatars.githubusercontent.com/u/218048661?v=4" width="50" height="50" align="center" />|Hpeach728|BG5JJY| |大学城|机电工程学院|
 | |阿空| | |大学城| |
 | | |BG7OES| |大学城| |
 | | |BG7MCC | | | |
+|<img src="https://avatars.githubusercontent.com/u/325494745?v=4&size=64" width="50" height="50" align="center" /> |寻风隐 |BH7IBD |https://github.com/fwind-hidden |大学城 |机电工程学院 |
 
 
 # 社团群聊结构
@@ -53,13 +51,14 @@ dateCreated: 2026-07-18T11:19:27.408Z
 |电台呼号|毕业时间|
 |----|----|
 |BA7MEM|2016届机电工程学院毕业生|
+|BG7PXE| |
 
 ---
 |校友|毕业时间|
 |----|----|
 |驰天电子|2000届本科毕业生|
 |||
-# 交流列表
+# 交流列表 && 广工HAM小分队成员
 |电台呼号| |电台呼号| |
 |-|-|-|-|
 |BI7MCC|广东省无线电协会|BD7OUR|广州大学|
