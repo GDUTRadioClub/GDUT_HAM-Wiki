@@ -2,10 +2,10 @@
 title: Wiki 贡献指南
 description: 如何通过网页或 GitHub 参与广工无线电社 Wiki 的编写、配图与维护
 published: true
-date: 2026-10-22T00:00:00.000Z
+date: 2026-09-28T14:35:10.736Z
 tags: 贡献指南, Wiki.js, GitHub
 editor: markdown
-dateCreated: 2025-11-11T09:27:31.780Z
+dateCreated: 2026-07-18T11:20:00.480Z
 ---
 
 # Wiki 贡献指南
@@ -15,7 +15,6 @@ dateCreated: 2025-11-11T09:27:31.780Z
 ## 本站技术结构
 
 | 项目 | 信息 |
-|------|------|
 | 站点地址 | <https://argdut.bi7khi.xyz/> |
 | 源码仓库 | <https://github.com/BI7KHI/GDUT_HAM-Wiki> |
 | 内容目录 | 仓库中的 `zh/` 目录 |
